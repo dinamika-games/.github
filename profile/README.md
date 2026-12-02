@@ -63,7 +63,7 @@ Row in front of your webcam, alone or with a friend, and train your abs as a Vik
 
 ![Drunken Vikings](https://media.githubusercontent.com/media/dinamika-games/drunken-vikings/main/docs/gameplay.gif)
 
-**Download:** [Windows](https://github.com/dinamika-games/drunken-vikings/releases/download/v1.0.0/drunken-vikings-1.0.0-windows.zip) | [macOS](https://github.com/dinamika-games/drunken-vikings/releases/download/v1.0.0/drunken-vikings-1.0.0-macos.zip) | [Linux](https://github.com/dinamika-games/drunken-vikings/releases/download/v1.0.0/drunken-vikings-1.0.0-linux.zip)
+**Download:** [Windows](https://github.com/dinamika-games/drunken-vikings/releases/download/v1.0.1/drunken-vikings-1.0.1-windows.zip) | [macOS](https://github.com/dinamika-games/drunken-vikings/releases/download/v1.0.1/drunken-vikings-1.0.1-macos.zip) | [Linux](https://github.com/dinamika-games/drunken-vikings/releases/download/v1.0.1/drunken-vikings-1.0.1-linux.zip)
 
 **[Read more & source code](https://github.com/dinamika-games/drunken-vikings)**
 
