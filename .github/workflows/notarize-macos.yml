@@ -53,7 +53,10 @@ on:
 
 jobs:
   notarize:
-    runs-on: macos-latest
+    # NOTE:
+    # The arm64 runners behind macos-latest are often out of capacity; the
+    # Intel runners sign and notarize the universal app just as well.
+    runs-on: macos-15-intel
     timeout-minutes: 60
 
     steps:
