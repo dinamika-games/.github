@@ -77,6 +77,16 @@ Jump, dig and collect gems and treasures as a dwarf miner in an underground adve
 
 **[Read more & source code](https://github.com/dinamika-games/jump-n-mine)**
 
+## Tactile Turtle
+
+Write programs with magnetic tiles on a metal plate, hold it up to the webcam and watch the turtle carry them out.
+
+![Tactile Turtle](https://raw.githubusercontent.com/dinamika-games/tactile-turtle/main/docs/gameplay.gif)
+
+**Play:** [In the browser](https://dinamika-games.github.io/tactile-turtle/), nothing to install | **Print:** [Tiles and plates](https://dinamika-games.github.io/tactile-turtle/print/)
+
+**[Read more & source code](https://github.com/dinamika-games/tactile-turtle)**
+
 # Manifesto of Dinamika Games
 
 A shadow hangs over the children's room: the shadow of the glowing screen.
