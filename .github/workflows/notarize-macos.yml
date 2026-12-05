@@ -61,7 +61,7 @@ jobs:
 
     steps:
       - name: Download the unsigned zips
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v7
         with:
           name: ${{ inputs.artifact }}
           path: unsigned
@@ -192,7 +192,7 @@ jobs:
           done
 
       - name: Upload the notarized zips
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: ${{ inputs.artifact }}-notarized
           path: notarized/*.zip
