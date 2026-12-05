@@ -9,7 +9,7 @@ Sail across the Adriatic by performing bird-dog exercises, explore ports and sol
 
 ![Bird Dog](https://media.githubusercontent.com/media/dinamika-games/bird-dog/main/docs/bird-dog.gif)
 
-**Download:** [Windows](https://github.com/dinamika-games/bird-dog/releases/download/v1.0.0/bird-dog-1.0.0-windows-x86_64.zip) | [macOS](https://github.com/dinamika-games/bird-dog/releases/download/v1.0.0/bird-dog-1.0.0-macos-universal.zip) | [Linux](https://github.com/dinamika-games/bird-dog/releases/download/v1.0.0/bird-dog-1.0.0-linux-x86_64.zip)
+**Download:** [Windows](https://github.com/dinamika-games/bird-dog/releases/download/v1.0.1/bird-dog-1.0.1-windows-x86_64.zip) | [macOS](https://github.com/dinamika-games/bird-dog/releases/download/v1.0.1/bird-dog-1.0.1-macos-universal.zip) | [Linux](https://github.com/dinamika-games/bird-dog/releases/download/v1.0.1/bird-dog-1.0.1-linux-x86_64.zip)
 
 **[Read more & source code](https://github.com/dinamika-games/bird-dog)**
 
@@ -19,7 +19,7 @@ Vacuum clean and cross-country ski using your body as the controller.
 
 ![Ergo Chaos](https://raw.githubusercontent.com/dinamika-games/ergo-chaos/main/docs/ergo-chaos.gif)
 
-**Download:** [Windows](https://github.com/dinamika-games/ergo-chaos/releases/download/v1.0.1/ergo-chaos-v1.0.1-windows-x86_64.zip) | [macOS](https://github.com/dinamika-games/ergo-chaos/releases/download/v1.0.1/ergo-chaos-v1.0.1-macos-universal.zip) | [Linux](https://github.com/dinamika-games/ergo-chaos/releases/download/v1.0.1/ergo-chaos-v1.0.1-linux-x86_64.zip)
+**Download:** [Windows](https://github.com/dinamika-games/ergo-chaos/releases/download/v1.0.2/ergo-chaos-v1.0.2-windows-x86_64.zip) | [macOS](https://github.com/dinamika-games/ergo-chaos/releases/download/v1.0.2/ergo-chaos-v1.0.2-macos-universal.zip) | [Linux](https://github.com/dinamika-games/ergo-chaos/releases/download/v1.0.2/ergo-chaos-v1.0.2-linux-x86_64.zip)
 
 **[Read more & source code](https://github.com/dinamika-games/ergo-chaos)**
 
@@ -29,7 +29,7 @@ Repel the head invaders by moving your head!
 
 ![Head Invaders](https://raw.githubusercontent.com/dinamika-games/head-invaders/main/docs/gameplay.gif)
 
-**Download:** [Windows](https://github.com/dinamika-games/head-invaders/releases/download/1.0.1/head-invaders-1.0.1-windows-x86_64.zip) | [macOS](https://github.com/dinamika-games/head-invaders/releases/download/1.0.1/head-invaders-1.0.1-macos-universal.zip) | [Linux](https://github.com/dinamika-games/head-invaders/releases/download/1.0.1/head-invaders-1.0.1-linux-x86_64.zip)
+**Download:** [Windows](https://github.com/dinamika-games/head-invaders/releases/download/v1.0.2/head-invaders-v1.0.2-windows-x86_64.zip) | [macOS](https://github.com/dinamika-games/head-invaders/releases/download/v1.0.2/head-invaders-v1.0.2-macos-universal.zip) | [Linux](https://github.com/dinamika-games/head-invaders/releases/download/v1.0.2/head-invaders-v1.0.2-linux-x86_64.zip)
 
 **[Read more & source code](https://github.com/dinamika-games/head-invaders)**
 
@@ -39,7 +39,7 @@ Aim with your hands and have a fun game of snowball.
 
 ![Splash 'n' Splat](https://media.githubusercontent.com/media/dinamika-games/splash-n-splat/main/docs/splash-n-splat.gif)
 
-**Download:** [Windows](https://github.com/dinamika-games/splash-n-splat/releases/download/v1.0.0/splash-n-splat-v1.0.0-windows-x86_64.zip) | [macOS](https://github.com/dinamika-games/splash-n-splat/releases/download/v1.0.0/splash-n-splat-v1.0.0-macos-universal.zip) | [Linux](https://github.com/dinamika-games/splash-n-splat/releases/download/v1.0.0/splash-n-splat-v1.0.0-linux-x86_64.zip)
+**Download:** [Windows](https://github.com/dinamika-games/splash-n-splat/releases/download/v1.0.1/splash-n-splat-1.0.1-windows-x86_64.zip) | [macOS](https://github.com/dinamika-games/splash-n-splat/releases/download/v1.0.1/splash-n-splat-1.0.1-macos-universal.zip) | [Linux](https://github.com/dinamika-games/splash-n-splat/releases/download/v1.0.1/splash-n-splat-1.0.1-linux-x86_64.zip)
 
 **[Read more & source code](https://github.com/dinamika-games/splash-n-splat)**
 
@@ -49,7 +49,7 @@ Ride across the vast Kazakh steppe, find lost animals and bring them home.
 
 ![Steppe Rescue](https://media.githubusercontent.com/media/dinamika-games/steppe-rescue/main/docs/steppe-rescue.gif)
 
-**Download:** [Windows](https://github.com/dinamika-games/steppe-rescue/releases/download/v1.0.0.0/steppe-rescue-v1.0.0.0-windows-x86_64.zip) | [macOS](https://github.com/dinamika-games/steppe-rescue/releases/download/v1.0.0.0/steppe-rescue-v1.0.0.0-macos.zip) | [Linux](https://github.com/dinamika-games/steppe-rescue/releases/download/v1.0.0.0/steppe-rescue-v1.0.0.0-linux-x86_64.zip)
+**Download:** [Windows](https://github.com/dinamika-games/steppe-rescue/releases/download/v1.0.1/steppe-rescue-1.0.1-windows-x86_64.zip) | [macOS](https://github.com/dinamika-games/steppe-rescue/releases/download/v1.0.1/steppe-rescue-1.0.1-macos.zip) | [Linux](https://github.com/dinamika-games/steppe-rescue/releases/download/v1.0.1/steppe-rescue-1.0.1-linux-x86_64.zip)
 
 **[Read more & source code](https://github.com/dinamika-games/steppe-rescue)**
 
@@ -73,7 +73,7 @@ Jump, dig and collect gems and treasures as a dwarf miner in an underground adve
 
 ![Jump 'n' Mine](https://media.githubusercontent.com/media/dinamika-games/jump-n-mine/v1.0.0/docs/jump-n-mine.gif)
 
-**Download:** [Latest release](https://github.com/dinamika-games/jump-n-mine/releases/latest)
+**Download:** [Windows](https://github.com/dinamika-games/jump-n-mine/releases/download/v1.0.1/jump-n-mine-1.0.1-windows-x86_64.zip) | [macOS](https://github.com/dinamika-games/jump-n-mine/releases/download/v1.0.1/jump-n-mine-1.0.1-macos-universal.zip) | [Linux](https://github.com/dinamika-games/jump-n-mine/releases/download/v1.0.1/jump-n-mine-1.0.1-linux-x86_64.zip)
 
 **[Read more & source code](https://github.com/dinamika-games/jump-n-mine)**
 
