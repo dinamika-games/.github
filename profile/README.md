@@ -87,6 +87,16 @@ Write programs with magnetic tiles on a metal plate, hold it up to the webcam an
 
 **[Read more & source code](https://github.com/dinamika-games/tactile-turtle)**
 
+## Baugenossen
+
+Steer a crane with push-ups and build what the residents of a housing cooperative need.
+
+![Baugenossen](https://media.githubusercontent.com/media/dinamika-games/Baugenossen/main/docs/baugenossen.gif)
+
+**Download:** [Windows](https://github.com/dinamika-games/Baugenossen/releases/download/v1.0.0/baugenossen-1.0.0-windows.zip) | [macOS](https://github.com/dinamika-games/Baugenossen/releases/download/v1.0.0/baugenossen-1.0.0-macos.zip) | [Linux](https://github.com/dinamika-games/Baugenossen/releases/download/v1.0.0/baugenossen-1.0.0-linux.zip)
+
+**[Read more & source code](https://github.com/dinamika-games/Baugenossen)**
+
 # Manifesto of Dinamika Games
 
 A shadow hangs over the children's room: the shadow of the glowing screen.
