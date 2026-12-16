@@ -97,6 +97,16 @@ Steer a crane with push-ups and build what the residents of a housing cooperativ
 
 **[Read more & source code](https://github.com/dinamika-games/Baugenossen)**
 
+## Learn by Boxing
+
+Learn anything by boxing: a question shows up with its answers, each on a punch; throw the right punch in front of the webcam.
+
+![Learn by Boxing](https://media.githubusercontent.com/media/dinamika-games/learn-by-boxing/main/docs/gameplay.gif)
+
+**Play:** [In the browser](https://dinamika-games.github.io/learn-by-boxing/), nothing to install
+
+**[Read more & source code](https://github.com/dinamika-games/learn-by-boxing)**
+
 # Manifesto of Dinamika Games
 
 A shadow hangs over the children's room: the shadow of the glowing screen.
